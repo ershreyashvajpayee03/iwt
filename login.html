@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login | SkillSync AI</title>
+</head>
+
+<body class="auth-page">
+
+    <!-- Navigation Bar -->
+    <header class="navbar auth-navbar">
+        <h2>
+            <span class="logo-icon">✦</span> SkillSync AI
+        </h2>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+    </header>
+
+    <!-- Login Section -->
+    <main class="auth-section">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <span class="auth-tag">AI-POWERED LEARNING</span>
+                <h1>Welcome back</h1>
+                <p>Continue your AI-powered learning journey.</p>
+            </div>
+
+            <form class="auth-form" action="index.html" method="get">
+
+                <!-- Email or Username -->
+                <div class="form-group">
+                    <label for="username">Email or username</label>
+                    <input type="text"
+                           id="username"
+                           placeholder="Enter email or username"
+                           autocomplete="username"
+                           required>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password"
+                           id="password"
+                           placeholder="Enter your password"
+                           autocomplete="current-password"
+                           required>
+                </div>
+
+                <!-- Role Selection -->
+                <div class="form-group">
+                    <label for="login-role">Select role</label>
+
+                    <select id="login-role" name="role" required>
+                        <option value="" disabled selected>
+                            Choose your role
+                        </option>
+                        <option value="student">Student</option>
+                        <option value="admin">Admin</option>
+                        <option value="parent">Parent</option>
+                    </select>
+                </div>
+
+                <!-- Remember Me and Forgot Password -->
+                <div class="form-options">
+
+                    <label class="check-label">
+                        <input type="checkbox" name="remember">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot password?</a>
+
+                </div>
+
+                <!-- Login Button -->
+                <button type="submit" class="auth-button">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Register</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="auth-footer">
+        &copy; 2026 SkillSync AI. All rights reserved.
+    </footer>
+
+</body>
+</html>

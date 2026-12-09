@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SkillSync AI</title>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <h2>
+            <a href="index.html" class="brand-link">
+                <span class="logo-icon">✺</span> SkillSync AI
+            </a>
+        </h2>
+
+        <nav>
+            <a href="#products">Products</a>
+            <a href="courses.html">Courses</a>
+            <a href="#pricing">Pricing</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html">Login</a>
+            <a href="#demo">Get a demo</a>
+            <a href="#enroll" class="enroll-btn">Enroll now</a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <h1>
+                Unlock your potential with AI-Powered learning
+            </h1>
+
+            <p>
+                Personalised courses and expert-driven insights
+                to help you master new skills.
+            </p>
+
+            <form class="email-form" id="enroll" action="register.html">
+
+                <input type="email"
+                       placeholder="Personal email"
+                       aria-label="Personal email"
+                       required>
+
+                <button type="submit" class="button">
+                    Enrol for free
+                </button>
+
+            </form>
+
+            <p class="terms">
+                By submitting this form, you agree to the SkillSync AI
+                Terms of Use &amp; Privacy Policy.
+            </p>
+
+        </section>
+
+
+        <!-- Dashboard -->
+        <section class="dashboard-container" id="dashboard">
+
+            <!-- Dashboard Topbar -->
+            <div class="dashboard-topbar">
+
+                <div class="dashboard-logo">
+
+                    <h2>
+                        <span class="logo-icon">✺</span>
+                        SkillSync AI
+                    </h2>
+
+                </div>
+
+                <div class="dashboard-search">
+
+                    <input type="search"
+                           placeholder="Search for courses, topics and instructors"
+                           aria-label="Search courses">
+
+                    <button type="button">
+                        Search
+                    </button>
+
+                </div>
+
+                <button class="notification"
+                        type="button"
+                        aria-label="Notifications">
+                    🔔
+                </button>
+
+                <img class="profile-image"
+                     src="assets/profile.jpg"
+                     alt="User profile">
+
+            </div>
+
+
+            <!-- Dashboard Body -->
+            <div class="dashboard-body">
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+
+                    <nav class="sidebar-menu">
+
+                        <a href="#dashboard" class="menu-item active">
+                            <span>⌂</span> Dashboard
+                        </a>
+
+                        <a href="#courses" class="menu-item">
+                            <span>▤</span> My Courses
+                        </a>
+
+                        <a href="#schedule" class="menu-item">
+                            <span>▦</span> Schedule
+                        </a>
+
+                        <a href="#achievements" class="menu-item">
+                            <span>☆</span> Achievements
+                        </a>
+
+                        <p class="menu-heading">Analytics</p>
+
+                        <a href="#progress" class="menu-item">
+                            <span>▥</span> My Progress
+                        </a>
+
+                        <a href="#messages" class="menu-item">
+                            <span>✉</span> Messages
+                        </a>
+
+                        <a href="#analytics" class="menu-item">
+                            <span>◉</span> Analytics
+                        </a>
+
+                    </nav>
+
+                </aside>
+
+
+                <!-- Main Content -->
+                <div class="main-content">
+
+                    <!-- Welcome Section -->
+                    <section class="welcome-section">
+
+                        <div class="welcome-text">
+
+                            <h2>Welcome Back, Shreyash</h2>
+
+                            <p>Your current progress &amp; activity</p>
+
+                        </div>
+
+                        <a href="courses.html" class="new-course-button">
+                            + New Course
+                        </a>
+
+                    </section>
+
+
+                    <!-- Dashboard Content -->
+                    <div class="dashboard-content">
+
+                        <!-- Left Content -->
+                        <div class="left-content">
+
+                            <!-- Statistics Cards -->
+                            <section class="stats-container" id="progress">
+
+                                <!-- Card 1 -->
+                                <article class="stat-card">
+
+                                    <div class="stat-header">
+
+                                        <h3>Learning Hours</h3>
+
+                                        <span class="stat-icon blue">
+                                            ◷
+                                        </span>
+
+                                    </div>
+
+                                    <h2>42.5</h2>
+
+                                    <p class="stat-description">
+                                        <span>↑ 12.3%</span> vs last week
+                                    </p>
+
+                                </article>
+
+
+                                <!-- Card 2 -->
+                                <article class="stat-card">
+
+                                    <div class="stat-header">
+
+                                        <h3>Completed Courses</h3>
+
+                                        <span class="stat-icon green">
+                                            ▤
+                                        </span>
+
+                                    </div>
+
+                                    <h2>10</h2>
+
+                                    <p class="stat-description">
+                                        <span>↑ 2</span> this month
+                                    </p>
+
+                                </article>
+
+
+                                <!-- Card 3 -->
+                                <article class="stat-card">
+
+                                    <div class="stat-header">
+
+                                        <h3>Skill Points</h3>
+
+                                        <span class="stat-icon orange">
+                                            ☆
+                                        </span>
+
+                                    </div>
+
+                                    <h2>1,250</h2>
+
+                                    <p class="stat-description">
+                                        <span>↑ 250</span> this week
+                                    </p>
+
+                                </article>
+
+                            </section>
+
+
+                            <!-- Continue Learning Section -->
+                            <section class="learning-section" id="courses">
+
+                                <h2>Continue Learning (3)</h2>
+
+                                <div class="course-container">
+
+                                    <!-- Course 1 -->
+                                    <article class="course-card">
+
+                                        <div class="course-thumbnail">
+
+                                            <img src="assets/figma.jpg"
+                                                 alt="Figma design course"
+                                                 loading="lazy">
+
+                                            <button class="play-button"
+                                                    aria-label="Play Figma course"
+                                                    type="button">
+                                                ▶
+                                            </button>
+
+                                        </div>
+
+                                        <div class="course-details">
+
+                                            <h3>Best Figma Courses</h3>
+
+                                            <p>A course by John Doe</p>
+
+                                            <div class="progress-bar">
+
+                                                <div class="progress-fill figma-progress">
+                                                </div>
+
+                                            </div>
+
+                                            <p>65% completed</p>
+
+                                        </div>
+
+                                    </article>
+
+
+                                    <!-- Course 2 -->
+                                    <article class="course-card">
+
+                                        <div class="course-thumbnail">
+
+                                            <img src="assets/web-design.jpg"
+                                                 alt="Web design course"
+                                                 loading="lazy">
+
+                                            <button class="play-button"
+                                                    aria-label="Play web design course"
+                                                    type="button">
+                                                ▶
+                                            </button>
+
+                                        </div>
+
+                                        <div class="course-details">
+
+                                            <h3>A New Way of Designing</h3>
+
+                                            <p>A course by Framer University</p>
+
+                                            <div class="progress-bar">
+
+                                                <div class="progress-fill design-progress">
+                                                </div>
+
+                                            </div>
+
+                                            <p>40% completed</p>
+
+                                        </div>
+
+                                    </article>
+
+
+                                    <!-- Course 3 -->
+                                    <article class="course-card">
+
+                                        <div class="course-thumbnail">
+
+                                            <img src="assets/deep-learning.jpg"
+                                                 alt="Deep learning course"
+                                                 loading="lazy">
+
+                                            <button class="play-button"
+                                                    aria-label="Play deep learning course"
+                                                    type="button">
+                                                ▶
+                                            </button>
+
+                                        </div>
+
+                                        <div class="course-details">
+
+                                            <h3>Deep Learning Specialization</h3>
+
+                                            <p>A course by DeepLearning.AI</p>
+
+                                            <div class="progress-bar">
+
+                                                <div class="progress-fill ai-progress">
+                                                </div>
+
+                                            </div>
+
+                                            <p>25% completed</p>
+
+                                        </div>
+
+                                    </article>
+
+                                </div>
+
+                            </section>
+
+                        </div>
+
+
+                        <!-- Right Content -->
+                        <aside class="right-content">
+
+                            <section class="current-course">
+
+                                <h2>Current Course</h2>
+
+                                <div class="current-course-card">
+
+                                    <h3>Figma design system</h3>
+
+                                    <div class="progress-info">
+
+                                        <span>Progress</span>
+                                        <span>65%</span>
+
+                                    </div>
+
+                                    <div class="progress-bar">
+
+                                        <div class="progress-fill figma-progress">
+                                        </div>
+
+                                    </div>
+
+                                    <p class="remaining-time">
+                                        ◷ 2.5 hours remaining
+                                    </p>
+
+                                    <button class="continue-button"
+                                            type="button">
+                                        Continue Learning
+                                    </button>
+
+                                </div>
+
+
+                                <!-- Next Up -->
+                                <h2 class="next-up-heading">
+                                    Next Up
+                                </h2>
+
+                                <div class="next-up">
+
+                                    <button class="next-play"
+                                            type="button"
+                                            aria-label="Play next lesson">
+                                        ▶
+                                    </button>
+
+                                    <div class="next-up-details">
+
+                                        <h3>
+                                            How to design better components
+                                        </h3>
+
+                                        <p>Lesson 5 · 40 min</p>
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+                        </aside>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section class="features" id="products">
+
+            <p>FEATURES</p>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

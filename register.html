@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Register | SkillSync AI</title>
+</head>
+
+<body class="auth-page">
+
+    <!-- Navigation Bar -->
+    <header class="navbar auth-navbar">
+
+        <h2>
+            <span class="logo-icon">✦</span> SkillSync AI
+        </h2>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </header>
+
+    <!-- Registration Section -->
+    <main class="auth-section">
+
+        <div class="auth-card register-card">
+
+            <div class="auth-heading">
+                <span class="auth-tag">AI-POWERED LEARNING</span>
+                <h1>Create account</h1>
+                <p>Start your personalised learning journey today.</p>
+            </div>
+
+            <form class="auth-form" action="login.html" method="get">
+
+                <!-- Full Name -->
+                <div class="form-group">
+                    <label for="fullname">Full name</label>
+                    <input type="text"
+                           id="fullname"
+                           placeholder="Enter your full name"
+                           autocomplete="name"
+                           minlength="2"
+                           required>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email"
+                           id="email"
+                           placeholder="Enter your email address"
+                           autocomplete="email"
+                           required>
+                </div>
+
+                <!-- Password -->
+                <div class="password-row">
+
+                    <div class="form-group">
+                        <label for="new-password">Password</label>
+                        <input type="password"
+                               id="new-password"
+                               placeholder="Create password"
+                               autocomplete="new-password"
+                               minlength="8"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">
+                            Confirm password
+                        </label>
+                        <input type="password"
+                               id="confirm-password"
+                               placeholder="Confirm password"
+                               autocomplete="new-password"
+                               minlength="8"
+                               required>
+                    </div>
+
+                </div>
+
+                <p class="password-hint">
+                    Password must contain at least 8 characters.
+                </p>
+
+                <!-- Role Selection -->
+                <div class="form-group">
+
+                    <label for="register-role">Select role</label>
+
+                    <select id="register-role" name="role" required>
+                        <option value="" disabled selected>
+                            Choose your role
+                        </option>
+                        <option value="student">Student</option>
+                        <option value="admin">Admin</option>
+                        <option value="parent">Parent</option>
+                    </select>
+
+                </div>
+
+                <!-- Subject Interests -->
+                <fieldset class="subject-fieldset">
+
+                    <legend>Subject interests</legend>
+
+                    <div class="subject-options">
+
+                        <label class="subject-option">
+                            <input type="checkbox" name="subject" value="ai">
+                            AI &amp; ML
+                        </label>
+
+                        <label class="subject-option">
+                            <input type="checkbox" name="subject" value="web">
+                            Web Development
+                        </label>
+
+                        <label class="subject-option">
+                            <input type="checkbox" name="subject" value="python">
+                            Python
+                        </label>
+
+                        <label class="subject-option">
+                            <input type="checkbox" name="subject" value="dsa">
+                            Data Structures
+                        </label>
+
+                        <label class="subject-option">
+                            <input type="checkbox" name="subject" value="design">
+                            UI/UX Design
+                        </label>
+
+                        <label class="subject-option">
+                            <input type="checkbox" name="subject" value="math">
+                            Mathematics
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <!-- Terms and Conditions -->
+                <label class="check-label terms-check">
+                    <input type="checkbox" name="terms" required>
+                    <span>
+                        I agree to the
+                        <a href="#">Terms and Conditions</a>
+                    </span>
+                </label>
+
+                <!-- Register Button -->
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="auth-footer">
+        &copy; 2026 SkillSync AI. All rights reserved.
+    </footer>
+
+</body>
+</html>

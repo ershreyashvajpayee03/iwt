@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Explore Courses | SkillSync AI</title>
+</head>
+
+<body class="courses-page">
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <h2>
+            <a href="index.html" class="brand-link">
+                <span class="logo-icon">✺</span> SkillSync AI
+            </a>
+        </h2>
+
+        <nav>
+            <a href="index.html#products">Products</a>
+            <a href="courses.html" class="active">Courses</a>
+            <a href="#pricing">Pricing</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html">Login</a>
+            <a href="#demo">Get a demo</a>
+            <a href="index.html#enroll" class="enroll-btn">Enroll now</a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero courses-hero">
+
+            <h1>Explore Courses</h1>
+
+            <p>
+                Discover new skills and unlock your potential
+                with AI-powered learning.
+            </p>
+
+            <form class="email-form course-search" role="search">
+
+                <input type="search"
+                    placeholder="Search for courses, topics or skills..."
+                    aria-label="Search courses">
+
+                <button type="button" class="button">
+                    Search
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Course Categories -->
+        <section class="course-categories" aria-label="Course categories">
+
+            <button type="button" class="category-button active">
+                All Courses
+            </button>
+
+            <button type="button" class="category-button">
+                AI &amp; ML
+            </button>
+
+            <button type="button" class="category-button">
+                Web Development
+            </button>
+
+            <button type="button" class="category-button">
+                Programming
+            </button>
+
+            <button type="button" class="category-button">
+                UI/UX Design
+            </button>
+
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-container" aria-label="Course filters">
+
+            <div class="filter-left">
+
+                <p>Filter by:</p>
+
+                <select name="difficulty" aria-label="Difficulty">
+                    <option value="">All Levels</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+
+                <select name="duration" aria-label="Duration">
+                    <option value="">Any Duration</option>
+                    <option value="short">Under 5 hours</option>
+                    <option value="medium">5 - 15 hours</option>
+                    <option value="long">Above 15 hours</option>
+                </select>
+
+            </div>
+
+            <div class="filter-right">
+
+                <label for="sort">Sort by:</label>
+
+                <select name="sort" id="sort">
+                    <option value="popular">Most Popular</option>
+                    <option value="rating">Highest Rated</option>
+                    <option value="newest">Newest</option>
+                </select>
+
+            </div>
+
+        </section>
+
+        <!-- Course Results Heading -->
+        <div class="catalog-heading">
+
+            <h2>All Courses</h2>
+
+            <p>Showing 6 courses</p>
+
+        </div>
+
+        <!-- Course Catalogue -->
+        <section class="catalog-container" aria-label="Available courses">
+
+            <!-- Course 1 -->
+            <article class="course-card catalog-card">
+
+                <div class="course-thumbnail">
+                    <img src="assets/python.jpg"
+                         alt="Python programming course">
+                </div>
+
+                <div class="catalog-details">
+
+                    <span class="course-category">
+                        Programming
+                    </span>
+
+                    <h3>Python Fundamentals</h3>
+
+                    <p class="instructor">
+                        By James Carter
+                    </p>
+
+                    <p class="catalog-description">
+                        Learn Python from scratch and develop
+                        strong programming fundamentals.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 6 hours</span>
+                        <span>Beginner</span>
+                        <span class="course-rating">★ 4.8</span>
+                    </div>
+
+                    <button type="button" class="button view-course">
+                        View Course
+                    </button>
+
+                </div>
+
+            </article>
+
+            <!-- Course 2 -->
+            <article class="course-card catalog-card">
+
+                <div class="course-thumbnail">
+                    <img src="assets/web-design.jpg"
+                         alt="Web development course">
+                </div>
+
+                <div class="catalog-details">
+
+                    <span class="course-category">
+                        Web Development
+                    </span>
+
+                    <h3>Web Development Bootcamp</h3>
+
+                    <p class="instructor">
+                        By Sarah Johnson
+                    </p>
+
+                    <p class="catalog-description">
+                        Build modern and responsive websites
+                        using HTML, CSS and JavaScript.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 24 hours</span>
+                        <span>Intermediate</span>
+                        <span class="course-rating">★ 4.7</span>
+                    </div>
+
+                    <button type="button" class="button view-course">
+                        View Course
+                    </button>
+
+                </div>
+
+            </article>
+
+            <!-- Course 3 -->
+            <article class="course-card catalog-card">
+
+                <div class="course-thumbnail">
+                    <img src="assets/machine-learning.jpg"
+                         alt="Machine learning course">
+                </div>
+
+                <div class="catalog-details">
+
+                    <span class="course-category">
+                        AI &amp; ML
+                    </span>
+
+                    <h3>Machine Learning Essentials</h3>
+
+                    <p class="instructor">
+                        By Alex Morgan
+                    </p>
+
+                    <p class="catalog-description">
+                        Understand machine learning algorithms
+                        and their real-world applications.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 12 hours</span>
+                        <span>Intermediate</span>
+                        <span class="course-rating">★ 4.8</span>
+                    </div>
+
+                    <button type="button" class="button view-course">
+                        View Course
+                    </button>
+
+                </div>
+
+            </article>
+
+            <!-- Course 4 -->
+            <article class="course-card catalog-card">
+
+                <div class="course-thumbnail">
+                    <img src="assets/figma.jpg"
+                         alt="Figma UI UX design course">
+                </div>
+
+                <div class="catalog-details">
+
+                    <span class="course-category">
+                        UI/UX Design
+                    </span>
+
+                    <h3>UI/UX Design with Figma</h3>
+
+                    <p class="instructor">
+                        By John Doe
+                    </p>
+
+                    <p class="catalog-description">
+                        Create beautiful interfaces and
+                        interactive prototypes using Figma.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 8 hours</span>
+                        <span>Beginner</span>
+                        <span class="course-rating">★ 4.7</span>
+                    </div>
+
+                    <button type="button" class="button view-course">
+                        View Course
+                    </button>
+
+                </div>
+
+            </article>
+
+            <!-- Course 5 -->
+            <article class="course-card catalog-card">
+
+                <div class="course-thumbnail">
+                    <img src="assets/data-structures.jpg"
+                         alt="Data structures programming course">
+                </div>
+
+                <div class="catalog-details">
+
+                    <span class="course-category">
+                        Programming
+                    </span>
+
+                    <h3>Data Structures in C</h3>
+
+                    <p class="instructor">
+                        By Daniel Wilson
+                    </p>
+
+                    <p class="catalog-description">
+                        Master arrays, linked lists, stacks,
+                        queues, trees and algorithms.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 14 hours</span>
+                        <span>Intermediate</span>
+                        <span class="course-rating">★ 4.6</span>
+                    </div>
+
+                    <button type="button" class="button view-course">
+                        View Course
+                    </button>
+
+                </div>
+
+            </article>
+
+            <!-- Course 6 -->
+            <article class="course-card catalog-card">
+
+                <div class="course-thumbnail">
+                    <img src="assets/deep-learning.jpg"
+                         alt="Deep learning course">
+                </div>
+
+                <div class="catalog-details">
+
+                    <span class="course-category">
+                        AI &amp; ML
+                    </span>
+
+                    <h3>Deep Learning Specialization</h3>
+
+                    <p class="instructor">
+                        By Emily Davis
+                    </p>
+
+                    <p class="catalog-description">
+                        Explore neural networks and advanced
+                        artificial intelligence concepts.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 30 hours</span>
+                        <span>Advanced</span>
+                        <span class="course-rating">★ 4.9</span>
+                    </div>
+
+                    <button type="button" class="button view-course">
+                        View Course
+                    </button>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Pagination -->
+        <div class="course-pagination">
+
+            <button type="button" class="page-button" disabled>
+                ← Previous
+            </button>
+
+            <button type="button" class="page-button active">
+                1
+            </button>
+
+            <button type="button" class="page-button" disabled>
+                Next →
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="catalog-footer">
+
+        <h2>
+            <span class="logo-icon">✺</span> SkillSync AI
+        </h2>
+
+        <p>Empowering your future through intelligent learning.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 SkillSync AI. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
